@@ -1,0 +1,20 @@
+#include<stdio.h>
+
+int add(int a, int b){
+int sum = a + b;
+return sum;
+}
+
+int main()
+{
+    int a,b;
+
+    printf("enter the values of a and b ");
+    scanf("%d%d",&a,&b);
+
+    
+
+    printf(" result is %d",add(a,b) );
+    
+
+}
